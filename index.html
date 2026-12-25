@@ -399,7 +399,7 @@
         <p class="text-xs text-sky-100/85">Arahkan kursor pada kartu untuk merasakan interaksi 3D &amp; sorotan.</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         <div class="tilt-card spotlight-card reveal-up bg-white rounded-2xl border border-white/50 shadow-[0_16px_40px_-18px_rgba(2,24,42,0.45)] p-6 space-y-4 group">
           <div class="relative w-12 h-12 rounded-xl bg-brand-50 text-brand-600 border border-brand-200 flex items-center justify-center overflow-hidden">
             <div id="lottie-qris" class="absolute inset-0 opacity-30 pointer-events-none"></div>
@@ -432,13 +432,24 @@
             <p class="text-xs text-[#475569] mt-1.5 leading-relaxed">Pendataan 1 Kartu Keluarga (Suami, Istri, Anak, No. KK, NIK, No. Rumah) lengkap dengan unggah foto KK dan import massal.</p>
           </div>
         </div>
+
+        <div class="tilt-card spotlight-card reveal-up bg-white rounded-2xl border border-white/50 shadow-[0_16px_40px_-18px_rgba(2,24,42,0.45)] p-6 space-y-4 group">
+          <div class="relative w-12 h-12 rounded-xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center overflow-hidden">
+            <div id="lottie-surat" class="absolute inset-0 opacity-30 pointer-events-none"></div>
+            <i data-lucide="file-text" class="relative z-10 w-6 h-6 transition-transform duration-300 group-hover:scale-110"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-base text-[#0F172A]">Surat Pengantar Digital &amp; QR Verifikasi</h3>
+            <p class="text-xs text-[#475569] mt-1.5 leading-relaxed">Ajukan surat dari HP, nomor surat terbit otomatis dengan data NIK &amp; No. KK, unduh langsung dalam PDF lengkap QR verifikasi.</p>
+          </div>
+        </div>
       </div>
     </section>
 
     <footer class="mt-auto border-t border-white/10 bg-[#0B1120]/60 backdrop-blur-sm">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-sky-200/75">
         <span>Portal Digital RT 06 / RW 09 · Kel. Curug, Bojongsari, Depok</span>
-        <span>&copy; 2026 kurniawan.my.id. All Rights Reserved.</span>
+        <span>&copy; 2026 joshkurniawan.my.id. All Rights Reserved.</span>
       </div>
     </footer>
   </div>
@@ -567,7 +578,7 @@
   <footer class="border-t border-[#D5E4EF] bg-white/80 backdrop-blur-sm pb-20 lg:pb-0">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-1.5 text-xs text-slate-500">
       <span>Kas &amp; Layanan Digital RT 06 / RW 09 · Kel. Curug, Bojongsari, Depok</span>
-      <span class="font-medium text-slate-600">&copy; 2026 kurniawan.my.id. All Rights Reserved.</span>
+      <span class="font-medium text-slate-600">&copy; 2026 joshkurniawan.my.id. All Rights Reserved.</span>
     </div>
   </footer>
 
@@ -4482,7 +4493,8 @@
       const targets = [
         { id: 'lottie-qris', color: [0.0, 0.333, 0.533, 1] },
         { id: 'lottie-kas', color: [0.02, 0.588, 0.412, 1] },
-        { id: 'lottie-kk', color: [0.31, 0.275, 0.898, 1] }
+        { id: 'lottie-kk', color: [0.31, 0.275, 0.898, 1] },
+        { id: 'lottie-surat', color: [0.851, 0.467, 0.024, 1] }
       ];
       let mounted = 0;
       targets.forEach(t => {
